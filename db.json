@@ -1,0 +1,365 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Introduction to TanStack Query",
+      "body": "TanStack Query is the missing data-fetching library for web applications.",
+      "author": "Tanner Linsley",
+      "createdAt": "2024-01-15",
+      "likes": 42
+    },
+    {
+      "id": "2",
+      "title": "Understanding Server State",
+      "body": "Server state is fundamentally different from client state and requires different tools.",
+      "author": "Dominik Dorfmeister",
+      "createdAt": "2024-02-20",
+      "likes": 35
+    },
+    {
+      "id": "3",
+      "title": "React Query vs SWR",
+      "body": "Both libraries solve similar problems but take different approaches to data fetching.",
+      "author": "Kent C. Dodds",
+      "createdAt": "2024-03-10",
+      "likes": 28
+    },
+    {
+      "id": "4",
+      "title": "Caching Strategies Explained",
+      "body": "Understanding staleTime and gcTime is crucial for optimal TanStack Query usage.",
+      "author": "TkDodo",
+      "createdAt": "2024-04-05",
+      "likes": 56
+    },
+    {
+      "id": "5",
+      "title": "Building Real-Time Apps",
+      "body": "Combine TanStack Query with WebSockets for real-time data synchronization.",
+      "author": "Shendy",
+      "createdAt": "2024-05-12",
+      "likes": 31
+    }
+  ],
+  "todos": [
+    {
+      "id": "1",
+      "title": "Learn useQuery basics",
+      "completed": true,
+      "priority": "high"
+    },
+    {
+      "id": "3",
+      "title": "Explore query invalidation",
+      "completed": true,
+      "priority": "medium"
+    },
+    {
+      "id": "4",
+      "title": "Try infinite queries",
+      "completed": true,
+      "priority": "medium"
+    },
+    {
+      "id": "5",
+      "title": "Implement optimistic updates",
+      "completed": true,
+      "priority": "low"
+    },
+    {
+      "id": "6",
+      "title": "Setup DevTools",
+      "completed": true,
+      "priority": "high"
+    },
+    {
+      "id": "7",
+      "title": "Build real-world demo",
+      "completed": false,
+      "priority": "high"
+    },
+    {
+      "id": "8",
+      "title": "Write tests",
+      "completed": false,
+      "priority": "low"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Shendy",
+      "email": "shendy@example.com",
+      "role": "Frontend Developer",
+      "avatar": "👨‍💻"
+    },
+    {
+      "id": "2",
+      "name": "Budi",
+      "email": "budi@example.com",
+      "role": "Backend Developer",
+      "avatar": "👨‍🔧"
+    },
+    {
+      "id": "3",
+      "name": "Ani",
+      "email": "ani@example.com",
+      "role": "UI/UX Designer",
+      "avatar": "👩‍🎨"
+    },
+    {
+      "id": "4",
+      "name": "Dewi",
+      "email": "dewi@example.com",
+      "role": "Tech Lead",
+      "avatar": "👩‍💼"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "name": "E-Commerce App",
+      "status": "active",
+      "userId": 1,
+      "progress": 75
+    },
+    {
+      "id": "2",
+      "name": "Dashboard Analytics",
+      "status": "active",
+      "userId": 2,
+      "progress": 45
+    },
+    {
+      "id": "3",
+      "name": "Mobile Banking",
+      "status": "completed",
+      "userId": 3,
+      "progress": 100
+    },
+    {
+      "id": "4",
+      "name": "Social Media Platform",
+      "status": "active",
+      "userId": 4,
+      "progress": 30
+    },
+    {
+      "id": "5",
+      "name": "Healthcare Portal",
+      "status": "pending",
+      "userId": 1,
+      "progress": 10
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Wireless Headphones",
+      "price": 299000,
+      "category": "electronics",
+      "stock": 45
+    },
+    {
+      "id": "2",
+      "name": "Mechanical Keyboard",
+      "price": 1250000,
+      "category": "electronics",
+      "stock": 23
+    },
+    {
+      "id": "3",
+      "name": "USB-C Hub",
+      "price": 450000,
+      "category": "electronics",
+      "stock": 67
+    },
+    {
+      "id": "4",
+      "name": "Laptop Stand",
+      "price": 350000,
+      "category": "accessories",
+      "stock": 34
+    },
+    {
+      "id": "5",
+      "name": "Monitor Light Bar",
+      "price": 550000,
+      "category": "accessories",
+      "stock": 12
+    },
+    {
+      "id": "6",
+      "name": "Webcam HD",
+      "price": 750000,
+      "category": "electronics",
+      "stock": 89
+    },
+    {
+      "id": "7",
+      "name": "Mouse Pad XL",
+      "price": 150000,
+      "category": "accessories",
+      "stock": 156
+    },
+    {
+      "id": "8",
+      "name": "Desk Organizer",
+      "price": 200000,
+      "category": "accessories",
+      "stock": 78
+    },
+    {
+      "id": "9",
+      "name": "Cable Management Kit",
+      "price": 120000,
+      "category": "accessories",
+      "stock": 234
+    },
+    {
+      "id": "10",
+      "name": "Ergonomic Mouse",
+      "price": 450000,
+      "category": "electronics",
+      "stock": 56
+    },
+    {
+      "id": "11",
+      "name": "Blue Light Glasses",
+      "price": 250000,
+      "category": "accessories",
+      "stock": 123
+    },
+    {
+      "id": "12",
+      "name": "Portable SSD 1TB",
+      "price": 1500000,
+      "category": "electronics",
+      "stock": 34
+    },
+    {
+      "id": "13",
+      "name": "USB Microphone",
+      "price": 890000,
+      "category": "electronics",
+      "stock": 19
+    },
+    {
+      "id": "14",
+      "name": "Wrist Rest",
+      "price": 180000,
+      "category": "accessories",
+      "stock": 67
+    },
+    {
+      "id": "15",
+      "name": "Screen Protector",
+      "price": 99000,
+      "category": "accessories",
+      "stock": 345
+    },
+    {
+      "id": "16",
+      "name": "Docking Station",
+      "price": 2100000,
+      "category": "electronics",
+      "stock": 8
+    },
+    {
+      "id": "17",
+      "name": "Noise Cancelling Earbuds",
+      "price": 1800000,
+      "category": "electronics",
+      "stock": 42
+    },
+    {
+      "id": "18",
+      "name": "Power Bank 20000mAh",
+      "price": 350000,
+      "category": "electronics",
+      "stock": 91
+    },
+    {
+      "id": "19",
+      "name": "Laptop Sleeve",
+      "price": 280000,
+      "category": "accessories",
+      "stock": 76
+    },
+    {
+      "id": "20",
+      "name": "Mini Projector",
+      "price": 3500000,
+      "category": "electronics",
+      "stock": 5
+    },
+    {
+      "id": "21",
+      "name": "Smart LED Strip",
+      "price": 220000,
+      "category": "electronics",
+      "stock": 134
+    },
+    {
+      "id": "22",
+      "name": "Desk Lamp",
+      "price": 380000,
+      "category": "accessories",
+      "stock": 45
+    },
+    {
+      "id": "23",
+      "name": "Bluetooth Speaker",
+      "price": 650000,
+      "category": "electronics",
+      "stock": 67
+    },
+    {
+      "id": "24",
+      "name": "Tablet Stylus",
+      "price": 420000,
+      "category": "accessories",
+      "stock": 28
+    },
+    {
+      "id": "25",
+      "name": "Wireless Charger",
+      "price": 250000,
+      "category": "electronics",
+      "stock": 189
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "postId": 1,
+      "text": "Great introduction! Very helpful.",
+      "author": "Budi"
+    },
+    {
+      "id": "2",
+      "postId": 1,
+      "text": "This changed how I think about data fetching.",
+      "author": "Ani"
+    },
+    {
+      "id": "3",
+      "postId": 2,
+      "text": "Server state management is indeed tricky.",
+      "author": "Dewi"
+    },
+    {
+      "id": "4",
+      "postId": 3,
+      "text": "I prefer TanStack Query for its features.",
+      "author": "Shendy"
+    },
+    {
+      "id": "5",
+      "postId": 4,
+      "text": "staleTime was a game changer for me!",
+      "author": "Budi"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
